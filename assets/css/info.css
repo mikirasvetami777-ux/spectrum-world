@@ -1,0 +1,8 @@
+.info{max-width:760px;margin-top:24px;line-height:1.6}
+.info h2{margin:28px 0 10px}
+.info ul{padding-left:20px}
+.info li{margin:6px 0}
+.info details{border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0;background:var(--card)}
+.info summary{cursor:pointer;font-weight:700}
+.info details p{margin:10px 0 0;color:var(--muted)}
+.info .demo{margin-top:28px;color:var(--muted);font-size:.9rem}

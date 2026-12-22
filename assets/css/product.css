@@ -1,0 +1,8 @@
+.pdp-grid{display:grid;gap:32px;grid-template-columns:1fr;margin-top:16px}
+@media (min-width:800px){.pdp-grid{grid-template-columns:1fr 1fr}}
+.pdp-img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:20px}
+.pdp-grid h1{margin:0 0 8px}
+.spec{border-collapse:collapse;width:100%}
+.spec th{text-align:left;color:var(--muted);font-weight:400;padding:8px 16px 8px 0;vertical-align:top}
+.spec td{padding:8px 0}
+.muted{color:var(--muted)}
