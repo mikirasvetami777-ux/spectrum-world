@@ -11,7 +11,7 @@ const header=`<header class="site-header"><div class="container hd">
 <a class="logo" href="${u('index.html')}" aria-label="SPECTRUM WORLD"><img class="logo-img" src="${u('images/logo.png')}" alt="SPECTRUM WORLD"></a>
 <nav class="nav" aria-label="Основное меню">
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false">Каталог ${I.chev}</button><ul>${cat}<li>${L('catalog','Все товары')}</li></ul></div>
-${L('about','О магазине')}${L('contacts','Контакты')}</nav>
+${L('about','О магазине')}${L('delivery','Доставка')}${L('contacts','Контакты')}</nav>
 <form class="search" role="search" action="${u('pages/catalog.html')}"><label class="vh" for="sq">Поиск товаров</label><input id="sq" type="search" name="q" placeholder="Поиск товаров" autocomplete="off"><button type="submit" aria-label="Поиск с ИИ">${I.search}<span>Поиск с ИИ</span></button></form>
 <div class="acts">
 <button class="ic js-search" type="button" aria-label="Поиск">${I.search}</button>
@@ -20,7 +20,7 @@ ${L('about','О магазине')}${L('contacts','Контакты')}</nav>
 <a class="ic" href="${u('pages/cart.html')}" aria-label="Корзина">${I.cart}<span class="cnt" data-cnt="cart" hidden>0</span></a>
 <a class="ic" href="${u('pages/account.html')}" aria-label="Личный кабинет">${I.user}</a>
 <button class="ic js-menu" type="button" aria-label="Меню" aria-expanded="false">${I.menu}</button></div></div>
-<div class="mob"><div class="container"><h3>Каталог</h3><ul style="list-style:none;margin:0;padding:0">${cat}</ul>${L('about','О магазине')}${L('contacts','Контакты')}${L('account','Личный кабинет')}</div></div></header>`;
+<div class="mob"><div class="container"><h3>Каталог</h3><ul style="list-style:none;margin:0;padding:0">${cat}</ul>${L('about','О магазине')}${L('delivery','Доставка')}${L('contacts','Контакты')}${L('account','Личный кабинет')}</div></div></header>`;
 const c='<li><a href="mailto:mikisvetamia@gmail.com">Email</a></li><li><a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://wa.me/375293221666" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+375293221666">+375 29 322 1666</a></li>';
 const footer=`<footer class="ft"><div class="container"><div class="ft-grid">
 <div class="ft-brand"><a class="logo" href="${u('index.html')}">SPECTRUM <span>WORLD</span></a><p><span class=foot-phrase>Взаимопонимание мира<br>с людьми.</span></p></div>
@@ -116,3 +116,6 @@ new MutationObserver(inject).observe(document.documentElement,{childList:true,su
     if (c.textContent.indexOf('Документы') > -1) c.classList.add('fdocs');
   });
 })();
+
+
+window.addEventListener('load',function(){document.querySelectorAll('#site-header a[href*="compare"]').forEach(function(a){a.title='Сравнение';});});
