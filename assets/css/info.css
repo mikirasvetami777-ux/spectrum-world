@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&display=swap');
 .info{max-width:760px;margin-top:24px;line-height:1.6}
 .info h2{margin:28px 0 10px}
 .info ul{padding-left:20px}
@@ -6,3 +7,6 @@
 .info summary{cursor:pointer;font-weight:700}
 .info details p{margin:10px 0 0;color:var(--muted)}
 .info .demo{margin-top:28px;color:var(--muted);font-size:.9rem}
+
+.about-motto{font-family:'Exo 2',sans-serif!important;font-style:italic;font-weight:800;font-size:clamp(1.25rem,2.4vw,1.8rem)!important;line-height:1.3!important;background:linear-gradient(180deg,#fff 30%,#b9c4e6);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.about-motto span{display:block;margin-top:8px;background:linear-gradient(180deg,#9fe4ff 40%,#2f7fd0);-webkit-background-clip:text;background-clip:text;color:transparent}
