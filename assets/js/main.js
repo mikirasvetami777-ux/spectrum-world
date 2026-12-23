@@ -12,7 +12,7 @@ const header=`<header class="site-header"><div class="container hd">
 <nav class="nav" aria-label="Основное меню">
 <div class="dd"><button type="button" aria-haspopup="true" aria-expanded="false">Каталог ${I.chev}</button><ul>${cat}<li>${L('catalog','Все товары')}</li></ul></div>
 ${L('about','О магазине')}${L('delivery','Доставка')}${L('contacts','Контакты')}</nav>
-<form class="search" role="search" action="${u('pages/catalog.html')}"><label class="vh" for="sq">Поиск товаров</label><input id="sq" type="search" name="q" placeholder="Поиск товаров" autocomplete="off"><button type="submit" aria-label="Поиск с ИИ">${I.search}<span>Поиск с ИИ</span></button></form>
+<form class="search" role="search" action="${u('pages/catalog.html')}"><label class="vh" for="sq">Поиск товаров</label><input id="sq" type="search" name="q" placeholder="Поиск товаров" autocomplete="off"><button type="submit" aria-label="Умный поиск">${I.search}<span>Умный поиск</span></button></form>
 <div class="acts">
 <button class="ic js-search" type="button" aria-label="Поиск">${I.search}</button>
 <a class="ic" href="${u('pages/favorites.html')}" aria-label="Избранное">${I.heart}<span class="cnt" data-cnt="fav" hidden>0</span></a>
