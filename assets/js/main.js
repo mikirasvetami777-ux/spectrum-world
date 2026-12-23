@@ -15,10 +15,10 @@ ${L('about','О магазине')}${L('delivery','Доставка')}${L('conta
 <form class="search" role="search" action="${u('pages/catalog.html')}"><label class="vh" for="sq">Поиск товаров</label><input id="sq" type="search" name="q" placeholder="Поиск товаров" autocomplete="off"><button type="submit" aria-label="Умный поиск">${I.search}<span>Умный поиск</span></button></form>
 <div class="acts">
 <button class="ic js-search" type="button" aria-label="Поиск">${I.search}</button>
-<a class="ic" href="${u('pages/favorites.html')}" aria-label="Избранное">${I.heart}<span class="cnt" data-cnt="fav" hidden>0</span></a>
-<a class="ic" href="${u('pages/compare.html')}" aria-label="Сравнение"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/></svg><span class="cnt" data-cnt="cmp" hidden>0</span></a>
-<a class="ic" href="${u('pages/cart.html')}" aria-label="Корзина">${I.cart}<span class="cnt" data-cnt="cart" hidden>0</span></a>
-<a class="ic" href="${u('pages/account.html')}" aria-label="Личный кабинет">${I.user}</a>
+<a class="ic" href="${u('pages/favorites.html')}" aria-label="Избранное" title="Избранное">${I.heart}<span class="cnt" data-cnt="fav" hidden>0</span></a>
+<a class="ic" href="${u('pages/compare.html')}" aria-label="Сравнение" title="Сравнение"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M3 8l4-4 4 4M17 20V4M13 16l4 4 4-4"/></svg><span class="cnt" data-cnt="cmp" hidden>0</span></a>
+<a class="ic" href="${u('pages/cart.html')}" aria-label="Корзина" title="Корзина">${I.cart}<span class="cnt" data-cnt="cart" hidden>0</span></a>
+<a class="ic" href="${u('pages/account.html')}" aria-label="Личный кабинет" title="Личный кабинет">${I.user}</a>
 <button class="ic js-menu" type="button" aria-label="Меню" aria-expanded="false">${I.menu}</button></div></div>
 <div class="mob"><div class="container"><h3>Каталог</h3><ul style="list-style:none;margin:0;padding:0">${cat}</ul>${L('about','О магазине')}${L('delivery','Доставка')}${L('contacts','Контакты')}${L('account','Личный кабинет')}</div></div></header>`;
 const c='<li><a href="mailto:mikisvetamia@gmail.com">Email</a></li><li><a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://wa.me/375293221666" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+375293221666">+375 29 322 1666</a></li>';
