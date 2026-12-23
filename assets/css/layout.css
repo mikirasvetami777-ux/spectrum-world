@@ -46,3 +46,10 @@
 
 .cmp-link,.cmp-rm{margin-top:10px;background:transparent;border:1px solid var(--line);color:#fff;border-radius:999px;padding:8px 12px;cursor:pointer;font:inherit;font-size:.85rem}
 .cmp-link[aria-pressed="true"]{background:#7FD1FF;color:#17102F;border-color:#7FD1FF}
+@media(min-width:601px){.search{display:block;position:relative;flex:1;min-width:0}.js-search{display:none!important}}
+@media(min-width:601px) and (max-width:767px){.site-header .search button span{display:none}}
+@media(min-width:768px) and (max-width:1024px){.site-header form.search button{padding:0 8px;gap:0}.site-header form.search button svg{display:none}}
+@media(min-width:601px) and (max-width:1024px){.site-header form.search button{width:94px!important;padding:0!important;gap:0!important;justify-content:center}.site-header form.search button svg{display:none!important}.site-header form.search button span{display:inline!important}}
+@media(min-width:601px) and (max-width:1024px){.site-header form.search{max-width:255px!important;margin:0 auto!important}.site-header form.search input{font-size:16px!important;padding:0 108px 0 14px!important}.site-header form.search button{width:104px!important;font-size:17px!important}}
+@media(min-width:601px) and (max-width:1024px){.site-header form.search{margin:0 0 0 auto!important}}
+@media(min-width:601px) and (max-width:1024px){.site-header form.search ~ *{margin-left:0!important}}

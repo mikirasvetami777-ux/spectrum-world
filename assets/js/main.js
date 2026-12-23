@@ -23,7 +23,7 @@ ${L('about','О магазине')}${L('contacts','Контакты')}</nav>
 <div class="mob"><div class="container"><h3>Каталог</h3><ul style="list-style:none;margin:0;padding:0">${cat}</ul>${L('about','О магазине')}${L('contacts','Контакты')}${L('account','Личный кабинет')}</div></div></header>`;
 const c='<li><a href="mailto:mikisvetamia@gmail.com">Email</a></li><li><a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener">Telegram</a></li><li><a href="https://wa.me/375293221666" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+375293221666">+375 29 322 1666</a></li>';
 const footer=`<footer class="ft"><div class="container"><div class="ft-grid">
-<div class="ft-brand"><a class="logo" href="${u('index.html')}">SPECTRUM <span>WORLD</span></a><p>Космос, природа, путешествия.</p></div>
+<div class="ft-brand"><a class="logo" href="${u('index.html')}">SPECTRUM <span>WORLD</span></a><p><span class=foot-phrase>Взаимопонимание мира<br>с людьми.</span></p></div>
 <div><h3>Покупателям</h3><ul><li>${L('delivery','Доставка и оплата')}</li><li>${L('returns','Возврат и обмен')}</li><li>${L('faq','Вопросы и ответы')}</li><li>${L('contacts','Контакты')}</li></ul></div>
 <div><h3>Каталог</h3><ul>${cat}</ul></div>
 <div><h3>О магазине</h3><ul><li>${L('about','О магазине')}</li></ul></div>
@@ -102,3 +102,17 @@ document.addEventListener('DOMContentLoaded',inject);
 new MutationObserver(inject).observe(document.documentElement,{childList:true,subtree:true});
 })();
 
+
+;(function(){
+  var head = Array.prototype.find.call(document.querySelectorAll('#site-footer *'), function(e){
+    return !e.children.length && e.textContent.trim() === 'Покупателям';
+  });
+  if (!head) return;
+  var grid = head.parentElement.parentElement;
+  grid.classList.add('fgrid');
+  var phrase = grid.querySelector('.foot-phrase');
+  Array.prototype.forEach.call(grid.children, function(c){
+    if (phrase && c.contains(phrase)) c.classList.add('fbrand');
+    if (c.textContent.indexOf('Документы') > -1) c.classList.add('fdocs');
+  });
+})();
