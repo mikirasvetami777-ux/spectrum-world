@@ -53,3 +53,5 @@
 @media(min-width:601px) and (max-width:1024px){.site-header form.search{max-width:255px!important;margin:0 auto!important}.site-header form.search input{font-size:16px!important;padding:0 108px 0 14px!important}.site-header form.search button{width:104px!important;font-size:17px!important}}
 @media(min-width:601px) and (max-width:1024px){.site-header form.search{margin:0 0 0 auto!important}}
 @media(min-width:601px) and (max-width:1024px){.site-header form.search ~ *{margin-left:0!important}}
+
+@media (min-width:1025px){.site-header .container.hd{width:min(1480px,calc(100vw - 48px))!important;max-width:none!important}}
